@@ -22,7 +22,7 @@ def demo():
 
 @app.get("/items")
 def read_items(db: Session = Depends(get_db)):
-    return crud.get_items(db)
+    return {"items": "Condom"}
 
 
 @app.post("/items")
