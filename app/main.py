@@ -21,7 +21,7 @@ def demo():
 
 
 @app.get("/items")
-def read_items(db: Session = Depends(get_db)):
+def read_items():
     return {"items": "Condom"}
 
 
